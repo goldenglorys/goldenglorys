@@ -6,19 +6,19 @@
 
 <!-- TELEMETRY START -->
 ```
-2026-11-28 · telemetry
+2026-11-29 · telemetry
 
-  output        1,950,919 loc           public 0% · private 100%
-  past 7d       +7,736 / -37            net +7,699
+  output        1,952,641 loc           public 0% · private 100%
+  past 7d       +1,955 / -48            net +1,907
   lifetime      +26.2M / -15.2M
 
   recent focus (90d, by commits touching that language)
-  md      ████████████████████    103
+  md      ████████████████████    105
   tsx     █████████···········     45
   json    ███████·············     35
   ts      █████···············     27
   js      █████···············     25
-  html    ██··················     10
+  html    ██··················     12
   css     █···················      5
   py      █···················      4
 
