@@ -6,30 +6,30 @@
 
 <!-- TELEMETRY START -->
 ```
-2026-12-01 · telemetry
+2026-12-02 · telemetry
 
-  output        1,952,641 loc           public 0% · private 100%
-  past 7d       +1,957 / -50            net +1,907
+  output        1,954,423 loc           public 0% · private 100%
+  past 7d       +5,676 / -1,758         net +3,918
   lifetime      +26.2M / -15.2M
 
   recent focus (90d, by commits touching that language)
-  md      ████████████████████    105
-  tsx     █████████···········     45
-  json    ███████·············     35
-  ts      █████···············     27
-  js      █████···············     25
-  html    ██··················     12
-  css     █···················      5
+  md      ████████████████████    119
+  tsx     █████████████·······     76
+  ts      ███████·············     40
+  json    ██████··············     36
+  js      ████················     25
+  html    ███·················     19
+  css     █···················      6
   py      █···················      4
 
   peak hour     00:00 UTC               41% past sunset (20:00–06:00)
   cadence       12h avg gap             longest: 825d 19h
   weekend share 24%                     sat 46% / sun 54%
-  files/commit  7.2 avg                 p95 21, max 538
-  commit streak 0 days                  longest ever: 489
+  files/commit  7.2 avg                 p95 22, max 538
+  commit streak 181 days                longest ever: 489
 
-  active repos  2 of 192
-  most-touched  ticker/src/App.tsx (8×)
+  active repos  3 of 192
+  most-touched  curriculum-vitae/job-applications.html (8×)
   favorite verb "update"                runner up: "fix"
 ```
 <!-- TELEMETRY END -->
