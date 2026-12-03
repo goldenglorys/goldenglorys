@@ -6,10 +6,10 @@
 
 <!-- TELEMETRY START -->
 ```
-2026-12-02 · telemetry
+2026-12-03 · telemetry
 
   output        1,954,423 loc           public 0% · private 100%
-  past 7d       +5,676 / -1,758         net +3,918
+  past 7d       +5,684 / -1,766         net +3,918
   lifetime      +26.2M / -15.2M
 
   recent focus (90d, by commits touching that language)
@@ -26,7 +26,7 @@
   cadence       12h avg gap             longest: 825d 19h
   weekend share 24%                     sat 46% / sun 54%
   files/commit  7.2 avg                 p95 22, max 538
-  commit streak 181 days                longest ever: 489
+  commit streak 0 days                  longest ever: 489
 
   active repos  3 of 192
   most-touched  curriculum-vitae/job-applications.html (8×)
