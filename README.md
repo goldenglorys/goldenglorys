@@ -6,7 +6,7 @@
 
 <!-- TELEMETRY START -->
 ```
-2026-12-06 · telemetry
+2026-12-07 · telemetry
 
   output        1,954,423 loc           public 0% · private 100%
   past 7d       +3,754 / -1,743         net +2,011
