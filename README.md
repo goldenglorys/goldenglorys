@@ -6,10 +6,10 @@
 
 <!-- TELEMETRY START -->
 ```
-2026-12-09 · telemetry
+2026-12-10 · telemetry
 
   output        1,954,423 loc           public 0% · private 100%
-  past 7d       +306 / -1,717           net -1,411
+  past 7d       +17 / -17               net +0
   lifetime      +26.2M / -15.2M
 
   recent focus (90d, by commits touching that language)
@@ -28,7 +28,7 @@
   files/commit  7.3 avg                 p95 22, max 538
   commit streak 0 days                  longest ever: 489
 
-  active repos  3 of 192
+  active repos  2 of 192
   most-touched  curriculum-vitae/job-applications.html (8×)
   favorite verb "update"                runner up: "fix"
 ```
