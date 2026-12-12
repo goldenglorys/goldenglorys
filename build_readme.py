@@ -147,7 +147,7 @@ def collect_commit_data():
                 continue
             _, _, filepath = parts
             current_files += 1
-            if Path(filepath).suffix.lower() in CODE_EXTS:
+            if visibility == "public" and Path(filepath).suffix.lower() in CODE_EXTS:
                 file_touch_counter[f"{repo_path.name}/{filepath}"] += 1
         if current_files:
             files_per_commit.append(current_files)
