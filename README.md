@@ -6,10 +6,10 @@
 
 <!-- TELEMETRY START -->
 ```
-2026-12-12 · telemetry
+2026-12-13 · telemetry
 
-  output        1,956,165 loc           public 0% · private 100%
-  past 7d       +3,359 / -802           net +2,557
+  output        3,380,811 loc           public 42% · private 58%
+  past 7d       +3,368 / -811           net +2,557
   lifetime      +26.2M / -15.2M
 
   recent focus (90d, by commits touching that language)
@@ -26,7 +26,7 @@
   cadence       12h avg gap             longest: 825d 19h
   weekend share 24%                     sat 46% / sun 54%
   files/commit  7.3 avg                 p95 22, max 538
-  commit streak 191 days                longest ever: 489
+  commit streak 0 days                  longest ever: 489
 
   active repos  4 of 192
   most-touched  demo/src/components/About.tsx (7×)
