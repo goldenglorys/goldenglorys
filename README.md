@@ -6,19 +6,19 @@
 
 <!-- TELEMETRY START -->
 ```
-2026-12-13 · telemetry
+2026-12-14 · telemetry
 
-  output        3,380,811 loc           public 42% · private 58%
-  past 7d       +3,368 / -811           net +2,557
+  output        1,957,587 loc           public 0% · private 100%
+  past 7d       +4,957 / -825           net +4,132
   lifetime      +26.2M / -15.2M
 
   recent focus (90d, by commits touching that language)
-  md      ████████████████████    122
-  tsx     ███████████████·····     89
+  md      ████████████████████    127
+  tsx     ██████████████······     89
   ts      ███████·············     44
   json    ███████·············     43
   js      █████···············     33
-  html    ███·················     19
+  html    ████················     23
   py      ██··················     12
   css     █···················      7
 
@@ -28,7 +28,7 @@
   files/commit  7.3 avg                 p95 22, max 538
   commit streak 0 days                  longest ever: 489
 
-  active repos  4 of 192
+  active repos  5 of 192
   most-touched  demo/src/components/About.tsx (7×)
   favorite verb "update"                runner up: "fix"
 ```
