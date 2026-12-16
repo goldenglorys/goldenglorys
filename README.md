@@ -6,10 +6,10 @@
 
 <!-- TELEMETRY START -->
 ```
-2026-12-15 · telemetry
+2026-12-16 · telemetry
 
-  output        1,957,587 loc           public 0% · private 100%
-  past 7d       +4,961 / -829           net +4,132
+  output        3,382,233 loc           public 42% · private 58%
+  past 7d       +4,962 / -830           net +4,132
   lifetime      +26.2M / -15.2M
 
   recent focus (90d, by commits touching that language)
@@ -25,7 +25,7 @@
   peak hour     00:00 UTC               41% past sunset (20:00–06:00)
   cadence       12h avg gap             longest: 825d 19h
   weekend share 24%                     sat 46% / sun 54%
-  files/commit  6.8 avg                 p95 22, max 538
+  files/commit  6.8 avg                 p95 21, max 538
   commit streak 0 days                  longest ever: 489
 
   active repos  5 of 192
