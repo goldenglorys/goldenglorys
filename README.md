@@ -6,26 +6,26 @@
 
 <!-- TELEMETRY START -->
 ```
-2026-12-17 · telemetry
+2026-12-18 · telemetry
 
-  output        1,957,587 loc           public 0% · private 100%
-  past 7d       +4,966 / -834           net +4,132
+  output        1,957,642 loc           public 0% · private 100%
+  past 7d       +5,053 / -862           net +4,191
   lifetime      +26.2M / -15.2M
 
   recent focus (90d, by commits touching that language)
-  md      ████████████████████    127
+  md      ████████████████████    128
   tsx     ██████████████······     89
   ts      ███████·············     44
   json    ███████·············     43
   js      █████···············     33
-  html    ████················     23
+  html    ████················     25
   py      ██··················     12
   css     █···················      7
 
   peak hour     00:00 UTC               41% past sunset (20:00–06:00)
   cadence       12h avg gap             longest: 825d 19h
   weekend share 24%                     sat 46% / sun 54%
-  files/commit  6.8 avg                 p95 21, max 538
+  files/commit  6.9 avg                 p95 21, max 538
   commit streak 0 days                  longest ever: 489
 
   active repos  5 of 192
