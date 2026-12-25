@@ -6,14 +6,14 @@
 
 <!-- TELEMETRY START -->
 ```
-2026-12-24 · telemetry
+2026-12-25 · telemetry
 
   output        1,957,837 loc           public 0% · private 100%
-  past 7d       +723 / -53              net +670
+  past 7d       +787 / -23              net +764
   lifetime      +26.2M / -15.2M
 
   recent focus (90d, by commits touching that language)
-  md      ████████████████████    129
+  md      ████████████████████    130
   tsx     █████████████·······     84
   ts      ███████·············     44
   json    ███████·············     43
@@ -28,7 +28,7 @@
   files/commit  6.9 avg                 p95 21, max 538
   commit streak 0 days                  longest ever: 489
 
-  active repos  2 of 192
+  active repos  3 of 192
   most-touched  sw/analysis/nir_classification/run_inference.py (6×)
   favorite verb "update"                runner up: "fix"
 ```
