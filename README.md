@@ -6,10 +6,10 @@
 
 <!-- TELEMETRY START -->
 ```
-2027-01-01 · telemetry
+2027-01-02 · telemetry
 
   output        1,958,030 loc           public 0% · private 100%
-  past 7d       +241 / -22              net +219
+  past 7d       +245 / -26              net +219
   lifetime      +26.2M / -15.2M
 
   recent focus (90d, by commits touching that language)
@@ -28,7 +28,7 @@
   files/commit  7.0 avg                 p95 21, max 538
   commit streak 0 days                  longest ever: 489
 
-  active repos  4 of 192
+  active repos  3 of 192
   most-touched  demo/src/lib/links.ts (6×)
   favorite verb "update"                runner up: "fix"
 ```
